@@ -1,0 +1,7 @@
+##gff-version 3
+##sequence-region scaf1 1 20000
+scaf1	synthetic	gene	1000	2500	.	+	.	ID=geneA
+scaf1	synthetic	gene	5000	7000	.	-	.	ID=geneB
+scaf1	synthetic	gene	9000	10500	.	+	.	ID=geneC
+scaf1	synthetic	gene	13000	15000	.	-	.	ID=geneD
+scaf1	synthetic	gene	18000	19500	.	+	.	ID=geneE
